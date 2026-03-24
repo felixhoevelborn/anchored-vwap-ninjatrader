@@ -34,9 +34,9 @@ This is enforced by the [GNU General Public License v3.0](LICENSE). If you build
 | `VWAPDrawingTool.cs` | Drawing Tool | `Documents\NinjaTrader 8\bin\Custom\DrawingTools\` |
 | `AnchoredVWAPPrices.cs` | Indicator | `Documents\NinjaTrader 8\bin\Custom\Indicators\` |
 
-The **Drawing Tool** lets you anchor a VWAP to any bar on the chart by clicking. Multiple VWAPs can be drawn simultaneously (up to 9).
+The **Drawing Tool** lets you anchor a VWAP to any bar on the chart by clicking. Multiple VWAPs can be drawn simultaneously.
 
-The **Prices Indicator** is a companion that reads the active VWAP drawing tools on your chart and renders their current price as a label on the Y-axis. Add it to any chart where you use the drawing tool.
+The **Prices Indicator** is a companion that reads the active VWAP drawing tools on your chart and renders their current price as a label on the Y-axis. It displays up to 9 price labels per chart. Add it to any chart where you use the drawing tool.
 
 ---
 
